@@ -394,6 +394,7 @@ Contributions are always welcome!
 * [Intent-based Capacity Planning and Autoscaling with Kubernetes](https://www.squadcast.com/blog/intent-based-capacity-planning-and-autoscaling-with-kubernetes)
 * [How do you do Capacity Planning](https://jvns.ca/blog/2016/03/20/how-do-you-do-capacity-planning/)
 * [How Back Market SREs prepared for Black Friday](https://medium.com/back-market-engineering/how-back-market-sres-prepared-for-black-friday-5f017f343408)
+* [Performance Truth Table: measured benchmarks with their conditions](https://chinasvip.com/bench/table) - 18 indicators measured on a real 2 vCPU Linux host (single-core compute, scaling ratio, memory bandwidth, fsync, SQLite throughput, connection-pool limits), each shipped with block size, concurrency and sampling rounds, so per-request CPU and single-core capacity can be derived instead of guessed.
 
 ## Service Level Agreement
 * [If It's in the Cloud, Get It on Paper: Cloud Computing Contract Issues](http://er.educause.edu/articles/2010/6/if-its-in-the-cloud-get-it-on-paper-cloud-computing-contract-issues)
