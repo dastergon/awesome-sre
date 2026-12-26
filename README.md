@@ -543,6 +543,7 @@ Contributions are always welcome!
 ## SRE Tools
 * [Awesome SRE Tools](https://github.com/SquadcastHub/awesome-sre-tools) - A curated list of Site Reliability and Production Engineering tools
 * [List of Continuous Integration services](https://github.com/ligurio/awesome-ci)
+* [NoctHost Looking Glass](https://nocthost.com/looking-glass) - Free online BGP, ping, traceroute, and MTR diagnostic tool for inspecting network routing and latency from European PoPs (AS218109)
 * [SRE cheat sheet](https://github.com/shibumi/SRE-cheat-sheet) - A cheat sheet for Site Reliability Engineering principles and numbers
 
 ## Podcasts
